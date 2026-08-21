@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "project": "project-13124985",
+  "generated_at": "2026-08-21 14:18:51",
+  "chrome": "E:\\playwright-browsers\\chromium-1187\\chrome-win\\chrome.exe",
+  "routes": [
+    "/",
+    "/about",
+    "/contact",
+    "/ending",
+    "/episodes"
+  ],
+  "route_count": 5,
+  "missing_assets": [],
+  "warnings": [
+    "缺失的非关键本地资源：/vite.svg"
+  ]
+}
